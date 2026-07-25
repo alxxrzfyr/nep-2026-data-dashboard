@@ -1,0 +1,20 @@
+{
+  "name": "pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "validate": "tsx src/validate.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "duckdb": "1.4.4",
+    "tsx": "4.23.1",
+    "unzipper": "0.12.5"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "@types/unzipper": "0.10.11"
+  }
+}

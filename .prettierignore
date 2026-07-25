@@ -1,0 +1,7 @@
+node_modules/
+pipeline/dist/
+dashboard/dist/
+.vercel/
+package-lock.json
+dashboard/public/data/
+lighthouse-report.json

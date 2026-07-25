@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+pipeline/dist/
+dashboard/dist/
+
+# Pipeline working directories
+pipeline/tmp/
+pipeline/output/
+
+# Vercel
+.vercel/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+

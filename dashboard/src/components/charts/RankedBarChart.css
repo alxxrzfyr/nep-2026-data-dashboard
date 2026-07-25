@@ -1,0 +1,11 @@
+/* Fills the panel body so the chart absorbs a stretched panel's extra height. */
+.ranked-bar-chart {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.ranked-bar-chart-note {
+  margin-top: var(--space-3);
+}

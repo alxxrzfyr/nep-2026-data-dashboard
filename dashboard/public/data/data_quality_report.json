@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-25T17:35:49.342Z",
+  "source": {
+    "archiveName": "budget_2026.zip",
+    "sourceRows": 771594,
+    "batches": [
+      {
+        "name": "nep_2026_batch_0001.json",
+        "rows": 100000
+      },
+      {
+        "name": "nep_2026_batch_0002.json",
+        "rows": 100000
+      },
+      {
+        "name": "nep_2026_batch_0003.json",
+        "rows": 100000
+      },
+      {
+        "name": "nep_2026_batch_0004.json",
+        "rows": 100000
+      },
+      {
+        "name": "nep_2026_batch_0005.json",
+        "rows": 100000
+      },
+      {
+        "name": "nep_2026_batch_0006.json",
+        "rows": 100000
+      },
+      {
+        "name": "nep_2026_batch_0007.json",
+        "rows": 100000
+      },
+      {
+        "name": "nep_2026_batch_0008.json",
+        "rows": 71594
+      }
+    ]
+  },
+  "classification": {
+    "summaryRows": 202996,
+    "detailRows": 568598,
+    "invalidRows": 0
+  },
+  "amounts": {
+    "scaleToPhp": 1000,
+    "summaryRawTotal": "6793162000",
+    "detailRawTotal": "6793162000",
+    "detailPhpTotal": "6793162000000",
+    "sourceAmountClasses": {
+      "positiveRows": 506748,
+      "zeroRows": 264843,
+      "negativeRows": 3
+    },
+    "detailAmountClasses": {
+      "positiveRows": 506747,
+      "zeroRows": 61848,
+      "negativeRows": 3
+    }
+  },
+  "quality": {
+    "duplicateIds": 0,
+    "missingByField": {
+      "id": 0,
+      "budget_type": 0,
+      "fiscal_year": 0,
+      "amount": 0,
+      "description": 1,
+      "prexc_fpap_id": 0,
+      "org_uacs_code": 203055,
+      "region_code": 203037,
+      "funding_uacs_code": 202996,
+      "funding_conversion_type": 202996,
+      "object_uacs_code": 202996
+    },
+    "organizationCoverageAmountPct": 59.7966,
+    "regionCoverageAmountPct": 77.3217
+  },
+  "output": {
+    "parquetRows": 568598,
+    "parquetBytes": 6294746,
+    "parquetSha256": "e0b1738cde9838c796892c720806f745245a2a8ec7b675ea53f3397b611b9e0b"
+  },
+  "timingMs": {
+    "extract": 1400,
+    "staging": 2886,
+    "audit": 1038,
+    "clean_detail": 866,
+    "reconciliation": 35,
+    "dimension_labels": 148
+  }
+}

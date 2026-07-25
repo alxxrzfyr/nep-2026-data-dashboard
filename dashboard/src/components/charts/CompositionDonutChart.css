@@ -1,0 +1,122 @@
+.composition-donut-container {
+  container-type: inline-size;
+  container-name: composition-donut;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.composition-donut {
+  min-width: 0;
+}
+
+.composition-donut-chart {
+  min-width: 0;
+}
+
+.composition-donut-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  align-content: start;
+  gap: var(--space-1) var(--space-4);
+  margin-top: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.composition-donut-legend-item {
+  min-width: 0;
+}
+
+.composition-donut-legend-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-2) var(--space-2);
+  border-radius: var(--radius-control);
+  text-align: left;
+  min-height: var(--min-touch-target);
+}
+
+button.composition-donut-legend-row:hover {
+  background: var(--color-surface-muted);
+}
+
+.composition-donut-legend-row-selected {
+  background: var(--color-surface-muted);
+  box-shadow: inset 3px 0 0 var(--color-primary);
+}
+
+.composition-donut-legend-row:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.composition-donut-legend-swatch {
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.composition-donut-legend-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 1px;
+}
+
+.composition-donut-legend-label {
+  font-size: var(--font-size-body);
+  line-height: 1.35;
+  color: var(--color-text);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.composition-donut-legend-row-selected .composition-donut-legend-label {
+  font-weight: 600;
+}
+
+.composition-donut-legend-meta {
+  font-size: var(--font-size-label);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@container composition-donut (min-width: 560px) {
+  .composition-donut {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 40%);
+    column-gap: var(--space-5);
+  }
+
+  .composition-donut-legend {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 0;
+    height: 100%;
+    overflow-y: auto;
+    scroll-snap-type: y proximity;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+
+  .composition-donut-legend-item {
+    scroll-snap-align: start;
+  }
+
+  .composition-donut-legend::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .composition-donut-legend::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 3px;
+  }
+}

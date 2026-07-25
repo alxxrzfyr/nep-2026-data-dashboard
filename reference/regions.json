@@ -1,0 +1,26 @@
+{
+  "dimension": "regions",
+  "sourceUrl": "https://uacs.gov.ph/downloads/resources/uacs-manual/UACS%20Manual.pdf",
+  "retrievedAt": "2026-07-26T00:00:00.000Z",
+  "entries": {
+    "01": "Region I - Ilocos Region",
+    "02": "Region II - Cagayan Valley",
+    "03": "Region III - Central Luzon",
+    "04": "Region IV-A - CALABARZON",
+    "05": "Region V - Bicol Region",
+    "06": "Region VI - Western Visayas",
+    "07": "Region VII - Central Visayas",
+    "08": "Region VIII - Eastern Visayas",
+    "09": "Region IX - Zamboanga Peninsula",
+    "10": "Region X - Northern Mindanao",
+    "11": "Region XI - Davao Region",
+    "12": "Region XII - SOCCSKSARGEN",
+    "13": "NCR - National Capital Region",
+    "14": "CAR - Cordillera Administrative Region",
+    "15": "BARMM - Bangsamoro",
+    "16": "Region XIII - Caraga",
+    "17": "Region IV-B - MIMAROPA",
+    "18": "Nationwide/Inter-Regional",
+    "19": "Reimbursement/Not Elsewhere Classified"
+  }
+}

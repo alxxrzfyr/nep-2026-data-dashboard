@@ -1,0 +1,48 @@
+.callout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-default);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface);
+}
+
+.callout-icon {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.callout-body {
+  font-size: var(--font-size-table);
+  line-height: 1.55;
+  color: var(--color-text-muted);
+  min-width: 0;
+}
+
+/* Tone is carried by the icon and label too, never by color alone. */
+.callout-title {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.callout-title::after {
+  content: ' ';
+}
+
+.callout-info {
+  border-left: 3px solid var(--color-primary);
+}
+
+.callout-info .callout-icon {
+  color: var(--color-primary);
+}
+
+.callout-warning {
+  border-left: 3px solid var(--color-warning);
+  background: #fdf8ef;
+}
+
+.callout-warning .callout-icon {
+  color: var(--color-warning);
+}

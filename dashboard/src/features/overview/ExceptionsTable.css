@@ -1,0 +1,84 @@
+.exceptions-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  flex: 1;
+  min-width: 0;
+}
+
+.exceptions-section {
+  min-width: 0;
+}
+
+.exceptions-section-title {
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-label);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  margin-bottom: var(--space-2);
+}
+
+.exceptions-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-table);
+  line-height: var(--line-height-table);
+  table-layout: fixed;
+}
+
+.exceptions-table th,
+.exceptions-table td {
+  padding: var(--space-2) 0;
+  text-align: left;
+  border-bottom: var(--border-default);
+  vertical-align: top;
+}
+
+.exceptions-table tr:last-child td {
+  border-bottom: none;
+}
+
+.exceptions-table th {
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-label);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.exceptions-table .numeric-col {
+  width: 9.5rem;
+  padding-left: var(--space-3);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Two lines: the description is the only context for a negative adjustment. */
+.exceptions-desc {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.exceptions-code {
+  display: block;
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-label);
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.exceptions-amount-negative {
+  color: var(--color-danger);
+  font-weight: 600;
+}
+
+.exceptions-empty {
+  font-size: var(--font-size-table);
+  color: var(--color-text-muted);
+}

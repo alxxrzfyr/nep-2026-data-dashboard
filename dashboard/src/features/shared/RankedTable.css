@@ -1,0 +1,344 @@
+.ranked-table-section {
+  background: var(--color-surface);
+  border: var(--border-default);
+  border-radius: var(--radius-panel);
+  padding: var(--panel-padding);
+  min-width: 0;
+}
+
+.ranked-table-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.ranked-table-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.ranked-table-note {
+  font-size: var(--font-size-label);
+  color: var(--color-text-muted);
+  max-width: 60ch;
+}
+
+.ranked-table-count {
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-label);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.ranked-table-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.ranked-table-search-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  flex: 1;
+  min-width: 0;
+  max-width: 22rem;
+}
+
+.ranked-table-search-label {
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-label);
+  color: var(--color-text-muted);
+}
+
+.ranked-table-search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-3);
+  border: var(--border-default);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  min-height: var(--min-touch-target);
+}
+
+.ranked-table-search:focus-within {
+  border-color: var(--color-focus);
+  outline: var(--focus-ring);
+  outline-offset: 1px;
+}
+
+.ranked-table-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  font-size: var(--font-size-body);
+  width: 100%;
+  min-width: 0;
+  color: var(--color-text);
+}
+
+.ranked-table-search input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.ranked-table-export {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-4);
+  font-size: var(--font-size-body);
+  font-weight: 600;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-control);
+  min-height: var(--min-touch-target);
+}
+
+.ranked-table-export:hover {
+  background: var(--color-surface-muted);
+}
+
+.ranked-table-wrapper {
+  overflow-x: auto;
+  border-top: var(--border-default);
+}
+
+.ranked-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-table);
+  line-height: var(--line-height-table);
+}
+
+.ranked-table th,
+.ranked-table td {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  border-bottom: var(--border-default);
+}
+
+.ranked-table th:first-child,
+.ranked-table td:first-child {
+  padding-left: 0;
+}
+
+.ranked-table th:last-child,
+.ranked-table td:last-child {
+  padding-right: 0;
+}
+
+.ranked-table th {
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-label);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  white-space: nowrap;
+}
+
+.ranked-table .numeric-col {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.ranked-table .rank-col {
+  width: 3.5rem;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.ranked-table .code-col {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-label);
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.ranked-table .name-col {
+  max-width: 34rem;
+}
+
+/* The selectable target is a button inside the row, not the row itself. */
+.ranked-table-row-button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: var(--color-text);
+  padding: var(--space-1) 0;
+  border-radius: var(--radius-control);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ranked-table-row-button:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.ranked-table tbody tr:hover {
+  background: var(--color-surface-muted);
+}
+
+/* Selection is marked by the inset bar and pressed state, not by tint alone. */
+.ranked-table tbody tr.selected {
+  background: var(--color-surface-muted);
+}
+
+.ranked-table tbody tr.selected td:first-child {
+  box-shadow: inset 3px 0 0 var(--color-primary);
+}
+
+.ranked-table tbody tr.selected .ranked-table-row-button {
+  font-weight: 600;
+}
+
+.ranked-table-empty {
+  text-align: center;
+  padding: var(--space-6) var(--space-3) !important;
+  color: var(--color-text-muted);
+}
+
+.ranked-table-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-top: var(--space-4);
+}
+
+.ranked-table-range {
+  font-size: var(--font-size-label);
+  color: var(--color-text-muted);
+}
+
+.ranked-table-pager {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.ranked-table-pager button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0 var(--space-3);
+  min-height: var(--min-touch-target);
+  font-size: var(--font-size-label);
+  font-weight: 600;
+  color: var(--color-primary);
+  border: var(--border-default);
+  border-radius: var(--radius-control);
+}
+
+.ranked-table-pager button:hover:not(:disabled) {
+  background: var(--color-surface-muted);
+}
+
+.ranked-table-pager button:disabled {
+  color: var(--color-text-muted);
+  opacity: 0.6;
+  cursor: default;
+}
+
+.ranked-table-page-info {
+  font-size: var(--font-size-label);
+  color: var(--color-text-muted);
+  padding-inline: var(--space-2);
+  white-space: nowrap;
+}
+
+.ranked-table-loading {
+  padding: var(--space-6);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-body);
+}
+
+.ranked-table-export-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  background: #fef2f2;
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-control);
+  font-size: var(--font-size-table);
+  color: var(--color-danger);
+  margin-bottom: var(--space-3);
+}
+
+.ranked-table-export-error button {
+  font-size: var(--font-size-label);
+  font-weight: 600;
+  color: var(--color-danger);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .ranked-table-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ranked-table-search-field {
+    max-width: none;
+  }
+
+  .ranked-table-export {
+    justify-content: center;
+  }
+
+  .ranked-table-wrapper {
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+
+  .ranked-table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--color-surface);
+  }
+
+  /* Amount matters more than the raw code here, and both do not fit. The code stays
+     in the detail drawer and the CSV export. */
+  .ranked-table .code-col {
+    display: none;
+  }
+
+  .ranked-table .name-col {
+    max-width: 12rem;
+  }
+}
+
+/* Narrow phones: drop the rank column too, so Amount and Share stay on screen. */
+@media (max-width: 479px) {
+  .ranked-table .rank-col {
+    display: none;
+  }
+
+  .ranked-table .name-col {
+    max-width: 9rem;
+  }
+
+  .ranked-table-pagination {
+    justify-content: center;
+  }
+}

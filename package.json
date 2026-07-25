@@ -1,0 +1,43 @@
+{
+  "name": "nep-2026-budget-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "pipeline",
+    "dashboard"
+  ],
+  "scripts": {
+    "install:verify": "npm ls --workspaces",
+    "pipeline": "npm run start --workspace pipeline",
+    "validate:data": "npm run validate --workspace pipeline",
+    "validate:queries": "npx tsx pipeline/src/validateGate2.ts",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit -p pipeline/tsconfig.json && tsc --noEmit -p dashboard/tsconfig.json",
+    "build": "npm run build --workspace dashboard",
+    "check": "npm run typecheck && npm run lint && npm run format:check",
+    "preview:check": "node scripts/preview-check.mjs",
+    "test": "vitest run",
+    "checksum:data": "sha256sum budget_2026.zip"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@axe-core/puppeteer": "4.11.0",
+    "@eslint/js": "10.0.1",
+    "eslint": "10.8.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "lighthouse": "13.4.1",
+    "prettier": "3.9.6",
+    "puppeteer": "24.9.0",
+    "typescript-eslint": "8.65.0",
+    "vitest": "4.1.10"
+  },
+  "allowScripts": {
+    "duckdb@1.4.4": true,
+    "esbuild@0.28.1": true
+  }
+}

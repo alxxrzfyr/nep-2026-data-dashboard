@@ -1,0 +1,68 @@
+/* Not pinned to the panel floor: that opened a gap above it in stretched panels. */
+.accessible-chart-table {
+  padding-top: var(--space-3);
+}
+
+.accessible-chart-table-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-label);
+  color: var(--color-primary);
+  padding: var(--space-2) var(--space-3);
+  margin-left: calc(-1 * var(--space-3));
+  border-radius: var(--radius-control);
+}
+
+.accessible-chart-table-toggle:hover {
+  background: var(--color-surface-muted);
+}
+
+.accessible-chart-table-scroll {
+  max-height: 22rem;
+  overflow-y: auto;
+  margin-top: var(--space-2);
+  border-top: var(--border-default);
+}
+
+.accessible-chart-table-content {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-table);
+  line-height: var(--line-height-table);
+}
+
+.accessible-chart-table-content th,
+.accessible-chart-table-content td {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  border-bottom: var(--border-default);
+}
+
+.accessible-chart-table-content th {
+  position: sticky;
+  top: 0;
+  background: var(--color-surface);
+  font-weight: var(--font-weight-label);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-label);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.accessible-chart-table-content .numeric-col {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.accessible-chart-table-content tbody tr:hover {
+  background: var(--color-surface-muted);
+}
+
+@media (pointer: coarse) {
+  .accessible-chart-table-toggle {
+    min-height: var(--min-touch-target);
+  }
+}
